@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATM Prototype</title>
+    <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+    <div class="atm-app">
+        <section class="screen screen-login active" id="login-screen">
+            <div class="atm-card">
+                <div class="atm-brand">
+                    <div class="atm-logo">💳</div>
+                    <h1>EMMDEVX BANK</h1>
+                </div>
+                <p class="subtitle">ATM Login System</p>
+                <label for="pin-input">Enter your PIN</label>
+                <input type="password" id="pin-input" placeholder="4-digit PIN" maxlength="6" />
+                <button id="login-btn">Login</button>
+                <p class="message" id="login-message"></p>
+            </div>
+        </section>
+
+        <section class="screen screen-dashboard" id="dashboard-screen">
+            <div class="atm-card">
+                <div class="atm-brand">
+                    <div class="atm-logo">🏦</div>
+                    <h1>EMMDEVX BANK</h1>
+                </div>
+                <div class="atm-header">
+                    <div>
+                        <h2>Welcome, User</h2>
+                        <p class="balance-line">Balance: <span id="balance-value">$1000.00</span></p>
+                    </div>
+                    <button id="logout-btn" class="secondary">Logout</button>
+                </div>
+
+                <div class="atm-actions">
+                    <button class="action-btn" data-action="deposit">Deposit</button>
+                    <button class="action-btn" data-action="withdraw">Withdraw</button>
+                    <button class="action-btn" data-action="checkBalance">Check Balance</button>
+                    <button class="action-btn" data-action="changePin">Change PIN</button>
+                    <button class="action-btn" data-action="payBills">Pay Bills</button>
+                    <button class="action-btn exit" data-action="exit">Exit</button>
+                </div>
+
+                <div class="atm-panel" id="atm-panel">
+                    <p>Select an action to continue.</p>
+                </div>
+
+                <div class="history-card">
+                    <h3>Transaction History</h3>
+                    <ul id="transaction-history">
+                        <li>No activity yet.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="Javascript/script.js"></script>
+</body>
+</html>
